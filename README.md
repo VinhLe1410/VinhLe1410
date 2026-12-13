@@ -1,9 +1,13 @@
 ## This Bio is sponsored by [my own resume](https://vinhle1410.github.io/my-resume/)
 
 > " Occasionally write good code
+> 
 > Frequently ping team leader at 7PM
+> 
 > Rice my `.config` folder more than eating actual rice
+> 
 > Handing off the thinking to AI is a sin, and I'm no sinner
+> 
 > Master of Jack, All of None "
 > 
 > **- Sun Tzu**
