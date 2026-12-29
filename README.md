@@ -14,14 +14,8 @@
 
 Full-stack Developer, AI-assisted Product Engineer, Vibe Slopper, I guess I'm all of them.
 
-Currently shipping production systems for 3rd-party clients at **Evolit** - web apps, extensions, data pipelines, workflows, you name it. Agentically (ka-boom).
+Done shipping production systems for 3rd-party clients at **Evolit** - web apps, extensions, data pipelines, workflows, you name it. Agentically (ka-boom).
 
-**Things I’ve chipped in on**
+Currently on a short break before starting a fresh work™.
 
-- [Zen Browser](https://github.com/zen-browser/desktop/pull/17316) — Fixed a bug where closing a tab could wake up one you’d put to sleep.
-- [Whispy](https://github.com/daaku/whispy/pull/3) — Added voice dictation support for Hyprland.
-- [Reactive Resume](https://github.com/reactive-resume/reactive-resume/pull/2556) — Cleaned up leftover Gotenberg references in the config.
-
-**What I've been using lately**
-
-`TypeScript` · `React` · `SvelteKit` · `Tailwind` · `AWS CDK` · `Node` · `Bun`
+Like to chime in on OSS projects - Zen Browser, whispy, potentially others.
